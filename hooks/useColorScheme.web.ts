@@ -14,7 +14,8 @@ export function useColorScheme() {
   const colorScheme = useRNColorScheme();
 
   if (hasHydrated) {
-    return colorScheme;
+    // Force light theme for web to test background issue
+    return 'light';
   }
 
   return 'light';

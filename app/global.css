@@ -1,0 +1,21 @@
+/* Global styles for web */
+html, body {
+  background-color: #ffffff !important;
+  color: #1e293b !important;
+}
+
+/* Force light theme for web */
+[data-theme="dark"] {
+  background-color: #ffffff !important;
+  color: #1e293b !important;
+}
+
+/* Ensure all themed views use our custom colors */
+.themed-view {
+  background-color: #ffffff !important;
+}
+
+/* Override any dark backgrounds */
+* {
+  background-color: inherit;
+}
